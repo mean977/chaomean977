@@ -1,0 +1,63 @@
+    
+body{
+    background-image:linear-gradient(rgb(146, 174, 235));
+    margin: 0;
+    padding:5%;
+    height: 100vh;
+    justify-content: center; 
+    text-align: center;
+    
+   
+}
+h1{
+    color: chocolate;
+    font-size: 40px;
+    text-align: center;
+    margin: 12px;
+    font-family: "IBM Plex Serif", serif;
+    
+}
+.form{
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 10px;
+    width: 300px;
+    margin: auto;
+}
+input{
+    
+    font-size: 20px;
+    padding:15px;
+    margin: 7px;
+    border-radius: 25px;
+    width: 20%;
+    background-color: palegoldenrod;
+      
+}
+button{
+    width: 12%;
+    padding: 12px;
+    border-radius: 20px;
+    font-size: 20px;
+    background-color: rgb(210, 52, 242);
+}
+p{
+    color: black;
+    font-size: 12px;
+    padding-bottom: ;
+    align-items: center;
+    text-align: center;
+    
+    
+}
+img{
+    margin-left: 20px;
+    height: auto;
+    width: 200px;
+    border-radius: 15px;
+    
+
+}
+
+

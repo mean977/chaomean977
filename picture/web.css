@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #fbe9d6, #f5deb3);
+  color: #333;
+}
+
+header {
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+
+.navbar h1 {
+  color: #5c3900;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #5c3900;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-btn {
+  background-color: #5c3900;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.navbar a:hover {
+  opacity: 0.8;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+.hero-img img {
+  width: 300px;
+  border-radius: 50%;
+  border: 8px solid #e2c6a7;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero-text h3 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.hero-text span {
+  color: #8b5d00;
+  font-weight: bold;
+}
+
+.social-icons {
+  margin: 20px 0;
+}
+
+.social-icons a {
+  color: #5c3900;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.cv-button {
+  background-color: #5c3900;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.cv-button:hover {
+  background-color: #3e2900;
+}

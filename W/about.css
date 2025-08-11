@@ -1,0 +1,324 @@
+/* Import the common style.css if it's not already linked from about.html */
+/* @import url('style.css'); */ /* Only if you want to combine them here, otherwise link in HTML */
+
+
+.about-page-main {
+    padding: 20px 50px;
+    background-color: #f8f8f8;
+}
+header{
+    background-color: #bec6ca;
+}
+
+.breadcrumb {
+    padding: 15px 0; 
+    font-size: 0.9em;
+    color: #666;
+}
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #eaf6f7, #c1e0e8); 
+    border-radius: 15px;
+    padding: 60px;
+    margin-bottom: 60px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    position: relative;
+    overflow: hidden; /
+}
+
+.about-hero-content {
+    flex: 1;
+    max-width: 60%;
+    z-index: 1;
+}
+
+.about-hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    color: #2c3e50; 
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.about-hero-content p {
+    font-size: 1.4em;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    background-color: #8B4513; 
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.cta-button:hover {
+    background-color: #6a350c;
+    transform: translateY(-3px);
+}
+
+.about-hero-image {
+    flex: 0 0 40%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.about-hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.mission-vision {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-bottom: 60px;
+    padding: 0 20px;
+    font-family: "Patrick Hand", cursive;
+    background-color: white;
+    color: black;
+    
+}
+
+.mv-card {
+    flex: 1;
+    background-color: #d2e1f1;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.mv-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #e15273; 
+    margin-bottom: 15px;
+}
+
+.mv-card p {
+    font-size: 1.1em;
+    color: #2c2836;
+    line-height: 1.7;
+    
+}
+
+.our-story {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 60px;
+    background-color: #ced4f5;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    font-family: "Patrick Hand", cursive;
+    color: black;
+    font-size: 18px;
+}
+
+.story-content {
+    flex: 1.5;
+}
+
+.story-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.story-content p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.story-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.story-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.our-values {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.our-values h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.value-item {
+    background-color: #b6dced;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: "Patrick Hand", cursive;
+    color: chocolate;
+}
+
+.value-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.value-item i {
+    font-size: 3em;
+    color: #4CAF50; 
+    margin-bottom: 15px;
+}
+
+.value-item h3 {
+    font-size: 1.4em;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.value-item p {
+    font-size: 1em;
+    color: #777;
+    line-height: 1.6;
+}
+
+.meet-the-team {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.meet-the-team h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 30px;
+}
+
+
+
+
+
+@media (max-width: 992px) {
+    .about-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px;
+    }
+    .about-hero-content {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    .about-hero-image {
+        flex: auto;
+    }
+    .mission-vision {
+        flex-direction: column;
+        padding: 0;
+    }
+    .mv-card {
+        margin-bottom: 20px;
+    }
+    .our-story {
+        flex-direction: column-reverse; 
+        text-align: center;
+        gap: 30px;
+        padding: 40px;
+    }
+    .values-grid, .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+        padding: 0 10px;
+    }
+   
+@media (max-width: 768px) {
+    .about-page-main {
+        padding: 15px 20px;
+    }
+    .about-hero-content h1 {
+        font-size: 2.8em;
+    }
+    .about-hero-content p {
+        font-size: 1.2em;
+    }
+    .mv-card h2, .our-story h2, .our-values h2, .meet-the-team h2 {
+        font-size: 2em;
+    }
+    .values-grid, .team-grid {
+        gap: 20px;
+    }
+    .team-member {
+        width: 250px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .about-page-main {
+        padding: 10px 15px;
+    }
+    .about-hero {
+        padding: 30px 20px;
+    }
+    .about-hero-content h1 {
+        font-size: 2em;
+    }
+    .about-hero-content p {
+        font-size: 1em;
+    }
+    .cta-button {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+    .mv-card h2, .our-story h2, .our-values h2, .meet-the-team h2 {
+        font-size: 1.8em;
+    }
+    .mv-card p, .story-content p, .value-item p {
+        font-size: 0.95em;
+    }
+    
+    
+}
+div{
+    background-color: rgb(220, 192, 156);
+}
+p{
+    font-family: "Patrick Hand", cursive;
+    color: black;
+}

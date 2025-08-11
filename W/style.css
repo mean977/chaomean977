@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+/* Basic Reset & Body Styles */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f8f8; /* Light background to match the image */
+    color: #333;
+    overflow-x: hidden; /* Prevent horizontal scroll due to hero image positioning */
+    line-height: 1.6;
+}
+
+/* Global Container / Wrapper (if you use one, otherwise padding on main/sections) */
+/* .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+} */
+
+
+/* Header & Navigation */
+header {
+    background-color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 50px; /* Consistent padding with other pages */
+    display: flex;
+    justify-content: flex-start; /* Align nav items to the left */
+    gap: 40px; /* Space between nav items */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.1em;
+    font-weight: 400;
+    transition: color 0.3s ease;
+    position: relative; /* For the active indicator */
+    padding-bottom: 5px; /* Space for the underline */
+}
+
+nav ul li a:hover {
+    color: #8B4513; /* A warm brown for hover effect */
+}
+
+nav ul li a.active {
+    color: #8B4513; /* Active link color */
+    font-weight: 700;
+}
+
+nav ul li a.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #8B4513; /* Underline for active link */
+    transform: scaleX(0.8); /* Slightly shorter underline */
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    padding: 15px 50px; /* Consistent padding */
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Hero Section - Main visual part of the homepage */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px; /* Adjust padding as needed */
+    position: relative;
+    overflow: hidden; /* Important for positioned images */
+    min-height: 600px; /* Ensure enough height for images */
+    background: linear-gradient(to right, #f8f8f8, #e0f2f7); /* Subtle gradient for background */
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 500px;
+    z-index: 1; /* Ensure content is above background elements */
+    padding-right: 30px; /* Space between text and images */
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4em; /* Large heading */
+    color: #333;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-content p {
+    font-size: 1.3em;
+    color: #8B0000; /* Dark red for emphasis as per image */
+    line-height: 1.5;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.show-more-btn {
+    background-color: #d3d3d3; /* Light grey */
+    color: #333;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.show-more-btn:hover {
+    background-color: #c0c0c0; /* Slightly darker grey */
+    transform: translateY(-2px);
+}
+
+.hero-images {
+    flex: 1; /* Allow images container to grow */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* For absolute positioning of child images */
+    height: 100%; /* Take full height of parent */
+}
+
+/* Individual Image Positioning (based on the provided screenshot) */
+.img-woman-cream {
+    position: absolute;
+    top: -50px; /* Adjust vertical position */
+    right: 30%; /* Adjust horizontal position relative to .hero-images */
+    width: 250px;
+    height: auto;
+    z-index: 2; /* Layering */
+    filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.2));
+}
+
+.img-woman-mask {
+    position: relative; /* Or absolute, depends on desired flow */
+    width: 350px; /* Larger central image */
+    height: auto;
+    border-radius: 50%; /* Circular background effect */
+    background-color: rgba(173, 216, 230, 0.5); /* Light blue background */
+    padding: 20px;
+    box-sizing: border-box; /* Include padding in width/height */
+    z-index: 3; /* Ensure it's on top */
+    left: 100px; /* Shift to the right relative to its normal position */
+    top: -20px;
+    filter: drop-shadow(5px 5px 15px rgba(0,0,0,0.25));
+}
+
+.img-products {
+    position: absolute;
+    bottom: -100px; /* Adjust vertical position */
+    left: 20%; /* Adjust horizontal position */
+    width: 300px;
+    height: auto;
+    border-radius: 50%; /* Circular background effect */
+    background-color: rgba(255, 255, 255, 0.7); /* White with transparency */
+    padding: 20px;
+    box-sizing: border-box;
+    z-index: 1; /* Behind the central image */
+    filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.15));
+}
+
+/* Responsive adjustments for the Homepage */
+@media (max-width: 992px) {
+    .hero-section {
+        flex-direction: column; /* Stack content and images vertically */
+        text-align: center;
+        padding: 40px 20px;
+        min-height: auto; /* Allow height to adjust */
+    }
+
+    .hero-content {
+        max-width: 100%;
+        padding-right: 0;
+        margin-bottom: 50px; /* Space between content and images */
+    }
+
+    .hero-content h1 {
+        font-size: 3em;
+    }
+
+    .hero-content p {
+        font-size: 1.1em;
+    }
+
+    .hero-images {
+        height: auto;
+        min-height: 400px; /* Ensure some height for stacked images */
+        width: 100%;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Adjust positions of images for smaller screens */
+    .img-woman-cream {
+        top: 0;
+        right: auto;
+        left: 65%; /* Adjust relative to center of images container */
+        transform: translateX(-50%);
+        width: 200px;
+    }
+
+    .img-woman-mask {
+        position: relative; /* Keep relative to flow */
+        left: 0;
+        top: 0;
+        width: 300px;
+        padding: 15px;
+    }
+
+    .img-products {
+        bottom: 0;
+        left: 35%; /* Adjust relative to center of images container */
+        transform: translateX(-50%);
+        width: 250px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .breadcrumb {
+        padding: 15px 20px;
+    }
+
+    .hero-section {
+        padding: 30px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+
+    .hero-content p {
+        font-size: 1em;
+    }
+
+    .show-more-btn {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+
+    .img-woman-cream {
+        width: 150px;
+        top: -20px;
+        left: 70%;
+    }
+
+    .img-woman-mask {
+        width: 250px;
+        padding: 10px;
+    }
+
+    .img-products {
+        width: 200px;
+        bottom: -50px;
+        left: 30%;
+    }
+}
+
+@media (max-width: 480px) {
+    nav ul {
+        flex-wrap: wrap; /* Allow navigation items to wrap */
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-section {
+        min-height: 500px; /* Ensure enough height even on small screens */
+    }
+
+    .hero-content h1 {
+        font-size: 2em;
+        letter-spacing: 1px;
+    }
+
+    .img-woman-cream {
+        width: 120px;
+        top: -10px;
+        right: auto;
+        left: 75%;
+    }
+
+    .img-woman-mask {
+        width: 200px;
+        padding: 8px;
+    }
+
+    .img-products {
+        width: 180px;
+        bottom: -30px;
+        left: 25%;
+    }
+}
+
+/* Simple Footer Styles */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    background-color: #333;
+    color: #eee;
+    font-size: 0.9em;
+}

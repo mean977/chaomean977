@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Natural Skincare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="products.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="products.html" class="active">Organic Product</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="product-page-main">
+        <div class="breadcrumb">
+            Home / Organic Product
+        </div>
+
+        <div class="page-content-wrapper">
+            <aside class="sidebar">
+                <h3>Filter by</h3>
+                <div class="filter-section">
+                    <h4>Category</h4>
+                    <ul>
+                        <li><a href="#">Face Cleansers</a></li>
+                        <li><a href="#">Moisturizers</a></li>
+                        <li><a href="#">Serums</a></li>
+                        <li><a href="#">Toners</a></li>
+                        <li><a href="#">Masks</a></li>
+                        <li><a href="#">Sunscreen</a></li>
+                        <li><a href="#">Body Care</a></li>
+                    </ul>
+                </div>
+
+                <div class="filter-section">
+                    <h4>Price Range</h4>
+                    <input type="range" min="0" max="200" value="100" class="slider" id="priceRange">
+                    <p>$<span id="priceValue">100</span></p>
+                    <button class="apply-filter-btn">Apply</button>
+                </div>
+
+                <div class="filter-section">
+                    <h4>Brand</h4>
+                    <input type="checkbox" id="brand Skin 1004" name="brand Skin 1004">
+                    <label for="brand Skin 1004">Brand Skin 1004</label><br>
+                    <input type="checkbox" id="brand Kon Khmer" name="brandKon Khmer">
+                    <label for="brandKon Khmer">Brand Kon Khmer</label><br>
+                    <input type="checkbox" id="brand Anua" name="brand Anua">
+                    <label for="brand Anua">Brand Anua</label>
+                </div>
+
+                <div class="filter-section">
+                    <h4>Rating</h4>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> & Up
+                    </div>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> & Up
+                    </div>
+                </div>
+            </aside>
+
+            <section class="product-listing">
+                <h2>All Organic Skincare Products</h2>
+
+                <div class="sort-options">
+                    <label for="sort-by">Sort by:</label>
+                    <select id="sort-by">
+                        <option value="popular">Popularity</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="newest">Newest Arrivals</option>
+                    </select>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="img/Form.jpg" alt="Organic Cleanser">
+                        <h3>Organic Face Cleanser</h3>
+                        <p class="brand Skin 1004">Brand Skin 1004</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <p class="price">$10.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/S.jpg" alt="Serum">
+                        <h3>Serum</h3>
+                        <p class="brand Skin 1004">Brand Skin 1004</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="price">$13.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/m.jpg" alt="Daily Moisturizer">
+                        <h3>Natural Daily Moisturizer</h3>
+                        <p class="brand Skin 1004">Brand Skin 1004</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <p class="price">$18.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/scrub.jpg" alt="Body Scrub">
+                        <h3>Body Scrub</h3>
+                        <p class="brand Kon Khmer">Brand Kon Khmer</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <p class="price">$30.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/night.jpg" alt="Night Cream">
+                        <h3>Restorative Night Cream</h3>
+                        <p class="brand Anua">Brand Anua</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="price">$20.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/mask.jpg" alt="Clay Mask">
+                        <h3>Detoxifying Clay Mask</h3>
+                        <p class="brand Skin 1004">Brand Skin 1004</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <p class="price">$12.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <a href="#" class="page-link disabled">&laquo; Previous</a>
+                    <a href="#" class="page-link active">1</a>
+                    <a href="#" class="page-link">2</a>
+                    <a href="#" class="page-link">3</a>
+                    <span class="page-link">...</span>
+                    <a href="#" class="page-link">10</a>
+                    <a href="#" class="page-link">Next &raquo;</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>
